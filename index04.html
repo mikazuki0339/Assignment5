@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>作品 04 · 期末综合项目</title>
+<style>
+  :root{
+    --paper:#F5F2EB;--ink:#3E362E;--soft:#6B5F52;--faint:#8C7D6B;--stamp:#B4552D;
+    --kai:"LXGW WenKai","Kaiti SC","KaiTi","STKaiti","Songti SC",serif;
+    --mono:"Courier New",Courier,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    min-height:100vh;display:grid;place-items:center;padding:24px;
+    background:radial-gradient(120% 85% at 50% 0%, #F2EAD9, #E8DDC8 60%, #DCCFB6);
+    color:var(--ink);font-family:var(--kai);
+  }
+  .card{
+    position:relative;width:min(520px,100%);padding:52px 32px 38px;
+    background:linear-gradient(158deg,#F8F4EA,#F1EADA);
+    box-shadow:0 26px 60px rgba(62,54,46,.24);border-radius:2px;
+    text-align:center;
+  }
+  .card::before{
+    content:"";position:absolute;top:-13px;left:50%;width:118px;height:26px;
+    transform:translateX(-50%) rotate(-1.6deg);
+    background:rgba(201,168,124,.55);
+    border-left:1px dashed rgba(120,100,70,.3);
+    border-right:1px dashed rgba(120,100,70,.3);
+  }
+  .no{font-family:var(--mono);font-size:10px;letter-spacing:.3em;color:var(--faint)}
+  h1{font-weight:400;font-size:clamp(23px,4vw,28px);letter-spacing:.08em;margin:14px 0 16px}
+  .desc{font-size:14px;line-height:2;color:var(--soft);max-width:22em;margin:0 auto 22px}
+  .status{
+    display:inline-block;padding:4px 14px;font-size:11px;letter-spacing:.16em;
+    color:var(--stamp);border:1px dashed rgba(180,85,45,.55);transform:rotate(-.8deg);
+  }
+  .todo{
+    margin:26px auto 0;padding:18px 20px;max-width:27em;text-align:left;
+    border-top:1px dashed rgba(140,125,107,.4);
+    border-bottom:1px dashed rgba(140,125,107,.4);
+    font-size:13px;line-height:2;color:var(--faint);
+  }
+  .todo b{color:var(--soft);font-weight:400}
+  a.back{
+    display:inline-block;margin-top:28px;font-family:var(--mono);font-size:10px;
+    letter-spacing:.18em;color:var(--faint);text-decoration:none;
+  }
+  a.back:hover{color:var(--stamp)}
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="no">NO.04 · 期末综合项目</div>
+    <h1>最后一页，留白</h1>
+    <p class="desc">把这一学期学到的叙事、视觉与代码收进最后一页。它会是这本小册子的结尾，也是下一本的开头。</p>
+    <span class="status">书写中</span>
+
+    <div class="todo">
+      <b>这一页会有：</b><br />
+      · 一个完整的交互叙事作品<br />
+      · 从概念、设计到实现的全部过程<br />
+      · 一份写给未来自己的说明
+    </div>
+
+    <a class="back" href="index.html">← 回到作品集</a>
+  </main>
+</body>
+</html>
