@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="陈一凡 个人头像占位图">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8F4EA"/>
+      <stop offset="1" stop-color="#EFE7D6"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#paper)"/>
+  <rect width="512" height="512" filter="url(#grain)" opacity="0.06"/>
+
+  <!-- 拍立得外框 -->
+  <rect x="40" y="34" width="432" height="444" rx="4" fill="#FBF7EC" stroke="#C9A87C" stroke-width="2"/>
+  <rect x="62" y="56" width="388" height="356" rx="2" fill="#F1E7D4" stroke="#B9AC94" stroke-width="1" stroke-dasharray="6 6"/>
+
+  <!-- 手绘头像线稿 -->
+  <g fill="none" stroke="#3E362E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.86">
+    <circle cx="256" cy="196" r="62"/>
+    <path d="M132 392c0-64 56-112 124-112s124 48 124 112"/>
+    <path d="M206 168c14-16 34-22 50-22s36 6 50 22"/>
+    <path d="M236 214c6 8 34 8 40 0"/>
+    <path d="M196 158c-6-26 20-42 60-42s66 16 60 42"/>
+  </g>
+
+  <!-- 肩线装饰 -->
+  <g fill="none" stroke="#B4552D" stroke-width="3" opacity="0.55">
+    <path d="M168 400c28-30 56-46 88-46s60 16 88 46"/>
+  </g>
+
+  <!-- 纸胶带 -->
+  <rect x="176" y="26" width="160" height="34" fill="#C9A87C" opacity="0.55" transform="rotate(-2 256 43)"/>
+
+  <!-- 文字标签 -->
+  <g font-family="'Courier New', Courier, monospace" fill="#8C7D6B">
+    <text x="256" y="446" text-anchor="middle" font-size="19" letter-spacing="3">AVATAR PLACEHOLDER</text>
+    <text x="256" y="470" text-anchor="middle" font-size="14" letter-spacing="2">陈一凡 · 2025106048</text>
+  </g>
+
+  <!-- 印章 -->
+  <g transform="rotate(-8 404 88)" fill="none" stroke="#B4552D" stroke-width="3" opacity="0.8">
+    <rect x="368" y="54" width="72" height="72" rx="4"/>
+    <text x="404" y="98" text-anchor="middle" font-size="22" font-family="'KaiTi','STKaiti',serif" fill="#B4552D" stroke="none">启封</text>
+  </g>
+</svg>
